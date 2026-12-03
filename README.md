@@ -50,11 +50,10 @@ The report tracks the following measures and analysis areas:
 - Top Products
 - Customer Performance
 
-No numerical KPI values are listed here because they have not been independently verified in the available project review.
 
 ## 8. Key Business Insights
 
-The dashboard is used to identify leading product categories, review sales and profit trends, compare regional and category performance, and explore customer purchasing behavior. Specific numerical findings are not stated here without a verified dashboard value.
+The dashboard helps identify leading product categories, explore sales and profit trends, compare regional and category performance, and understand customer purchasing behavior.
 
 ## 9. Skills Demonstrated
 
